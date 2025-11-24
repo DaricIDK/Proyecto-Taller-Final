@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Gimnasio VitalForce</title>
+<link rel="icon" href="images/icon.png" type="image/png"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- Header -->
+<header class="site-header">
+    <div class="container header-inner">
+    <div class="brand">
+        <img src="images/logo.png" alt="Logo Gimnasio VitalForce" class="logo" />
+        <span class="brand-name">VitalForce</span>
+    </div>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Abrir menú">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#horarios">Horario</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    </div>
+</header>
+
+<!-- Banner principal -->
+<section id="inicio" class="hero" role="banner" aria-labelledby="hero-title">
+    <div class="hero-overlay">
+    <div class="container hero-content">
+        <h1 id="hero-title">Tu salud, nuestra prioridad</h1>
+        <p class="lead">Entrená con profesionales. Programas personalizados para todos los niveles.</p>
+        <a class="btn" href="#contacto">Contactanos</a>
+    </div>
+    </div>
+</section>
+
+<!-- Servicios -->
+<section id="servicios" class="section">
+    <div class="container">
+    <h2>Servicios</h2>
+    <p class="section-intro">Ofrecemos una amplia variedad de actividades para ayudarte a alcanzar tus objetivos.</p>
+
+    <div class="servicios-grid" role="list">
+        <article class="servicio reveal" role="listitem">
+        <img src="images/serv1.jpg" alt="Icono Musculación" class="serv-icon" />
+        <h3>Musculación</h3>
+        <p>Área equipada con máquinas y pesas libres. Plan de entrenamiento personalizado.</p>
+        </article>
+
+        <article class="servicio reveal" role="listitem">
+        <img src="images/serv2.jpg" alt="Icono Crossfit" class="serv-icon" />
+        <h3>CrossFit</h3>
+        <p>Entrenamientos intensos en grupo para mejorar fuerza y resistencia.</p>
+        </article>
+
+        <article class="servicio reveal" role="listitem">
+        <img src="images/serv3.jpg" alt="Icono Clases Grupales" class="serv-icon" />
+        <h3>Clases Grupales</h3>
+        <p>Yoga, Spinning, Funcional y más. Horarios para todos los niveles.</p>
+        </article>
+
+        <article class="servicio reveal" role="listitem">
+        <img src="images/serv4.jpg" alt="Icono Nutrición" class="serv-icon" />
+        <h3>Nutrición</h3>
+        <p>Asesoramiento nutricional personalizado para potenciar tus resultados.</p>
+        </article>
+    </div>
+    </div>
+</section>
+
+<!-- Horarios y costos -->
+<section id="horarios" class="section alt">
+    <div class="container reveal">
+    <h2>Horario & Planes</h2>
+
+    <div class="horarios-grid">
+        <div class="horarios-card">
+        <h3>Horario de atención</h3>
+        <table class="horario-table" aria-labelledby="horario-label">
+            <caption id="horario-label" class="visually-hidden">Horarios del gimnasio</caption>
+            <thead>
+            <tr><th>Día</th><th>Horario</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>Lunes - Viernes</td><td>7:00 - 22:00</td></tr>
+            <tr><td>Sábado</td><td>8:00 - 18:00</td></tr>
+            <tr><td>Domingo</td><td>Cerrado</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="planes-card">
+        <h3>Planes y costos</h3>
+        <ul class="planes-list">
+            <li><strong>Plan Mensual:</strong> $15.000</li>
+            <li><strong>Plan Trimestral:</strong> $40.000</li>
+            <li><strong>Plan Anual:</strong> $160.000</li>
+            <li><strong>Clases sueltas:</strong> $5000 por clase</li>
+        </ul>
+        <p class="small">Precios de ejemplo. Consultar promociones vigentes en el gimnasio.</p>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="section">
+    <div class="container reveal">
+    <h2>Contacto</h2>
+
+    <div class="contact-grid">
+        <div class="contact-info">
+            <p><strong>Dirección:</strong> Lamarque | Av. Sarmiento </p>
+            <p><strong>Teléfono:</strong> +54 9 298 434-1416 </p>
+            <p><strong>Email:</strong> <a href="mailto:info@vitalforce.com">info@vitalforce.com</a></p>
+            <p><strong>Redes:</strong> <a href="https://www.instagram.com/vitalforcegym" aria-label="Instagram" target="_blank">Instagram</a></p>
+        </div>
+
+<!-- Mapa -->
+        <div class="map-wrapper" aria-hidden="false" aria-label="Ubicación en mapa">
+        <iframe
+            src="https://www.google.com/maps/embed/v1/place?q=Argentina%20Rio%20Negro%20Lamarque%20Gimnasio%20Spalte&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
+            width="100%" height="280" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="container">
+    <p>© 2025 Gimnasio VitalForce — Todos los derechos reservados</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
